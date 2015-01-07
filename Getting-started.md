@@ -1,5 +1,3 @@
-# Getting started
-
 There is currently no bower package, but you can point bower at the github endpoint:
 
     bower install --save https://github.com/g00fy-/angular-datepicker.git
